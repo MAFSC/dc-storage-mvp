@@ -1,0 +1,20 @@
+# Rust build artifacts
+target/
+**/target/
+Cargo.lock
+
+# Databases
+*.db
+*.sqlite
+
+# Local secrets
+.env
+*.env
+private_key.txt
+deploy_output.txt
+latency_deploy.txt
+route_deploy.txt
+settlement_deploy.txt
+
+# OS
+.DS_Store
